@@ -28,9 +28,13 @@ I am sure that both of them works for this extension.
 
 ## Step 4 - Compiling
 
+The .java file is located in "com/watermelonice/DynamicVariables/DynamicVariables.java"
+
 ### <b>If you are using "appinventor-sources-master",</b>
 
-The .java file is located in "...\appinventor-sources-master\appinventor\components\src\com\watermelonice\DynamicVariables"
+Download all the code from that repository as zip. Extract to wherever you want (for example C:/appinventor-sources-master)
+
+Your package should be in the `appinventor > components > src` folder. For example, in `com` folder add `watermelonice` folder, then `DynamicVariables` folder, finally the .java file.
 
 When you are ready, go to ".../appinventor-sources-master/appinventor" in file explorer, right-click and choose git bash here. Execute `ant extensions`.
 Or you can open `cmd`, `powershell`,`git bash` or any other terminal directly, type `cd (the directory of ".../appinventor-sources-master/appinventor")` and execute `ant extensions` there.
@@ -42,7 +46,19 @@ If you see `BUILD FAILED`, that's mean there're something wrong in your code.
 
 ### <b>If you are using "extension-template",</b>
 
-The .java file is located in "...\extension-template\src\com\watermelonice\DynamicVariables"
+Go to your desire directory where the extension-template located in file explorer, right-click and click Git Bash here.
+Execute `git clone https://github.com/mit-cml/extension-template.git`
+
+After done, close it, go into the folder "extension-template", right-click and click Git Bash here.
+Execute
+```
+git submodule deinit .
+git pull
+git submodule update --init
+```
+Your setup is ready now.
+
+Your package should be in the `src` folder. For example, in `com` folder add `watermelonice` folder, then `DynamicVariables` folder, finally the .java file.
 
 When you are ready, go to ".../extension-template" in file explorer, right-click and choose git bash here. Execute `ant extensions`.
 Or you can open `cmd`, `powershell`, `git bash`, or any other terminal directly, type `cd (the directory of ".../extension-template")` and execute `ant extensions` there.
